@@ -1,2 +1,24 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 15px;
+    color: #1c1917;
+    background-color: #faf9f6;
+    -webkit-font-smoothing: antialiased;
+}
+
+input, button, select, textarea {
+    font-family: inherit;
+}
